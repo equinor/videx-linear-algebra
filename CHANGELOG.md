@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.36](https://github.com/equinor/videx-linear-algebra/compare/v1.0.35...v1.0.36) (2026-12-17)
+
+
+### Bug Fixes
+
+* **npm:** bump vite from 8.3.5 to 8.4.4 ([#178](https://github.com/equinor/videx-linear-algebra/issues/178)) ([eae1ab1](https://github.com/equinor/videx-linear-algebra/commit/eae1ab1b21a78aa0f322a97ce541a658a9735e6e))
+
 ## [1.0.35](https://github.com/equinor/videx-linear-algebra/compare/v1.0.34...v1.0.35) (2026-12-07)
 
 
