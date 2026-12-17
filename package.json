@@ -1,6 +1,6 @@
 {
   "name": "@equinor/videx-linear-algebra",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "description": "A library with linear algebra used by Videx.",
   "type": "module",
   "main": "dist/index.cjs",
